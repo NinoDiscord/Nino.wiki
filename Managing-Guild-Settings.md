@@ -5,7 +5,7 @@ View the settings by running x!settings view
 
 ## Adding and removing a punishment:
 ```
-x!settings add <amount of warnings> <punishment> [--soft] [--temp <time can be x timeunit or x(initial of timeunit)>] [--days <amount of days to delete messages of>] [--roleid <role id>]
+x!settings add <amount of warnings> <punishment> [--soft] [--time <time can be x timeunit or x(initial of timeunit)>] [--days <amount of days to delete messages of>] [--roleid <role id>]
 ```
 Example (This will add a punishment: a soft ban after 3 warnings):
 ```
