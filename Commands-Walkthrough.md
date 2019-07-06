@@ -51,5 +51,12 @@ For example:
   Arguments:
   - case id - the case id to edit
   - reason - the reason to replace with
+* prune - Prunes messages from the channel according to the specified filters
+  
+  Arguments:
+  - amount - the number of messages to delete
+  Flags:
+  - filter - This should be either bot, user or new. This is the filter to sort it by. Bot means to only prune messages written by bots, user means to only prune messages written by non-bot users, and new means to only prune messages that are new.
+
 
 Hopefully, now you know how to use Nino as a basic moderation bot, but that's not all! Nino has some more complex features that can really assist your guild!
