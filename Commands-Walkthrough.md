@@ -55,6 +55,7 @@ For example:
   
   Arguments:
   - amount - the number of messages to delete
+
   Flags:
   - filter - This should be either bot, user or new. This is the filter to sort it by. Bot means to only prune messages written by bots, user means to only prune messages written by non-bot users, and new means to only prune messages that are new.
 
