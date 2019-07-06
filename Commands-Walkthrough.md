@@ -58,6 +58,6 @@ For example:
 
   Flags:
   - filter - This should be either bot, user or new. This is the filter to sort it by. Bot means to only prune messages written by bots, user means to only prune messages written by non-bot users, and new means to only prune messages that are new.
-
+* warn, warnings, pardon - Check the [warnings and punishments](https://github.com/auguwu/Nino/wiki/Warnings-and-Punishments) guide.
 
 Hopefully, now you know how to use Nino as a basic moderation bot, but that's not all! Nino has some more complex features that can really assist your guild!
