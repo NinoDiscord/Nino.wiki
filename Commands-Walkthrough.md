@@ -1,63 +1,99 @@
 # Generic Commands
-These commands usually show data about the bot and its use.
 
-* help - Shows you the commands or the documentation of a specific command
-
-  Arguments:
-  - command [Optional] - The command to show information about
-* invite - Gives you the invite link of Nino
-* ping - Shows you the latency of the bot
-* settings - I will do a rundown of this later in the guide, you use this to modify your guild's settings
-* shardinfo - Shows some information about the shard
-* statistics - Shows some cool statistics
-* uptime - Shows the bot's uptime
+|Name|Description|Argument(s)|
+|`help`|Shows you a list of the commands Nino has or the documentation of a specific command|`command [Optional]`|
+|`invite`|Gives you the link of the bot|None|
+|`ping`|Shows the latency by milliseconds of the bot|None|
+|`settings`|Shows you a list of settings, sets a new variable to a settings, resets a setting key to the default value|`subcommand`, `value`|
+|`shardinfo`|Shows information about Nino's shards|None|
+|`statistics`|Realtime statistics|None|
+|`uptime`|Shows the bot's current uptime|None|
 
 # Moderation Commands
-These are the commands that you will use the most. Some of these commands are more sophisticated and advanced, I will walk you through all of the features.
 
-The reason flag can be specified on most simple mod commands to add a reason to the case in the moderation log. Commands supported: ban, mute, kick, unmute, unban.
+> The core feature of Nino! These are the commands that you will use the most.
+>
+> The `--reason` or `--r` flag is used to set a reason or you can use the `reason` command to update a reason.
+>
+> **The following commands have support for the reason flag**: `ban`, `kick`, `mute`, `unmute`, and `unban`
 
-For example:
-`x!ban @dondish --reason=bad boy`
+## x!ban <user> [--reason] [--time] [--soft] [--days]
 
-* ban - Bans a user
+> Bans a user from the current guild.
 
-  Arguments:
-  - user mention or user id - the user to ban
-  Flags: 
-  - time [Optional] - the amount of time before unbanning automatically
-  - soft [Optional] - whether to unban immediately after the ban
-  - days [Optional] - the number of days to delete messages from
-* mute - Mutes a user
+### Arguments
 
-  Arguments:
-  - user mention or user id - the user to mute
-  Flags: 
-  - time [Optional] - the amount of time before unmuting automatically
-* kick - Kicks a user
+- user: [User](https://abal.moe/Eris/docs/User) - The user to ban
 
-  Arguments:
-  - user mention or user id - the user to kick
-* unban - Unbans a user
+### Flags
 
-  Arguments:
-  - user mention or user id - the user to unban
-* unmute - Unmutes a user
+- time: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - The time string to ban before unbanning automatically
+  - **Required**: false
+- soft: [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Whenever to unban immediately after the ban
+  - **Required**: false
+- days: [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) - Amount of days to delete messages from
+  - **Required**: false
 
-  Arguments:
-  - user mention or user id - the user to unmute
-* reason - Edits the reason for a case in the moderation log
+## x!mute <user> [--reason] [--time]
 
-  Arguments:
-  - case id - the case id to edit
-  - reason - the reason to replace with
-* prune - Prunes messages from the channel according to the specified filters
-  
-  Arguments:
-  - amount - the number of messages to delete
+> Mutes a user for a specific amount or forever
 
-  Flags:
-  - filter - This should be either bot, user or new. This is the filter to sort it by. Bot means to only prune messages written by bots, user means to only prune messages written by non-bot users, and new means to only prune messages that are new.
-* warn, warnings, pardon - Check the [warnings and punishments](https://github.com/auguwu/Nino/wiki/Warnings-and-Punishments) guide.
+### Arguments
 
-Hopefully, now you know how to use Nino as a basic moderation bot, but that's not all! Nino has some more complex features that can really assist your guild!
+- user: [User](https://abal.moe/Eris/docs/User) - The user to mute
+
+### Flags
+
+- time: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - The time string to mute before unmuting automatically
+  - **Required**: false
+
+## x!kick <user> [--reason]
+
+> Kicks a user from the guild
+
+### Arguments
+
+- user: [User](https://abal.moe/Eris/docs/User) - The user to kick
+
+## x!unban <user> [--reason]
+
+> Unbans a user from the current guild
+
+### Arguments
+
+- user: [User](https://abal.moe/Eris/docs/User) - The user to unban
+
+## x!unmute <user> [--reason]
+
+> Unmutes a user from the current guild
+
+### Arguments
+
+- user: [User](https://abal.moe/Eris/docs/User) - The user to unmute
+
+## x!reason <caseID> <reason>
+
+> Updates a reason for a mod log case
+
+### Arguments
+
+- caseID: [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) - The case ID to edit
+- reason: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - The reason to replace
+
+## x!prune <amount> [--filter]
+
+> Prunes messages from a channel from a specific filter
+
+### Arguments
+
+- amount: [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) The number of messages to delete from (range: `2-100`)
+
+### Flags
+
+- filter: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - The filter to use
+  - **Required**: true
+  - **Filters**: `bot` | `user` | `new`
+
+## x!warn <user> [--reason] | x!warnings <user> | x!pardon <user>
+
+> Visit the [warnings and punishments](https://github.com/auguwu/Nino/wiki/Warnings-and-Punishments) guide
