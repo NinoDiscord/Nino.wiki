@@ -1,6 +1,7 @@
 # Generic Commands
 
 |Name|Description|Argument(s)|
+|---|---|---|
 |`help`|Shows you a list of the commands Nino has or the documentation of a specific command|`command [Optional]`|
 |`invite`|Gives you the link of the bot|None|
 |`ping`|Shows the latency by milliseconds of the bot|None|
