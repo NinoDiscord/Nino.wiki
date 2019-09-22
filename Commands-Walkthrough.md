@@ -5,7 +5,7 @@
 |`help`|Shows you a list of the commands Nino has or the documentation of a specific command|`command [Optional]`|
 |`invite`|Gives you the link of the bot|None|
 |`ping`|Shows the latency by milliseconds of the bot|None|
-|`settings`|Shows you a list of settings, sets a new variable to a settings, resets a setting key to the default value|`subcommand`, `value`|
+|`settings`|Shows you a list of settings, set a new variable to settings, resets a setting key to the default value|`subcommand`, `value`|
 |`shardinfo`|Shows information about Nino's shards|None|
 |`statistics`|Realtime statistics|None|
 |`uptime`|Shows the bot's current uptime|None|
@@ -30,7 +30,7 @@
 
 - time: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - The time string to ban before unbanning automatically
   - **Required**: false
-- soft: [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Whenever to unban immediately after the ban
+- soft: [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - Whether to unban immediately after the ban
   - **Required**: false
 - days: [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) - Amount of days to delete messages from
   - **Required**: false
