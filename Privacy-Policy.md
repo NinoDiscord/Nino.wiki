@@ -1,5 +1,5 @@
 # Privacy Policy
-Last Updated: 19.08.20
+Last Updated: 30.11.20
 
 
 The Nino Team built the Nino app as a Free app. This SERVICE is provided by Nino at no cost and is intended for use as is. This page is used to inform website visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service. If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy. The terms used in this
@@ -8,7 +8,18 @@ Privacy Policy has the same meanings as in our Terms and Conditions, which is ac
 
 The information that we request is will be retained by us and used as described in this privacy policy.
 
-## Cookies
+## Data Collection
+There are three types of data that we collect, saved in different tiers of storage:
+
+| Storage Tier                           | Memory - Temporary Cache                                                                                                                                  | Disk - Persistent Storage                      | Cookies                                            |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|----------------------------------------------------|
+| Description of Data Collected          | Guild data, Channel data, Messages, Public user data                                                                                                      | User Ids, Message Ids, Guild Ids, Channel Ids - All encrypted in our database.  | User data, encrypted by a modern, secure algorithm |
+| Purpose of Data Collected              | Provide a cache for preventing unnecessary REST calls to the Discord API. This allows us to optimize our services and provide the best experience we can. | Required by our services in order to function. | Display user data in our Website                   |
+| Who data may be shared with or sold to | No-one                                                                                                                                                    | No-one                                         | No-one                                             |
+| How users can access their data        | All user data saved in this tier is publicly exposed by the Discord API.                                                                                  | There is no user data here                     | By making a REST call to our website API while logged in.    |
+| Where are the servers located?         | United States of America                                                                                                                                  | United States of America                       | -                                                  |
+
+## Cookies - Website
 Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory. This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
 
 ## Service Providers
@@ -25,3 +36,9 @@ These Services do not address anyone under the age of 13. We do not knowingly co
 
 ## Changes to This Privacy Policy
 We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+
+## Contact Information
+### By E-Mail:
+nino@augu.dev
+### By Discord
+https://discord.com/invite/pEKkg9r
