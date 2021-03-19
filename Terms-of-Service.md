@@ -5,7 +5,7 @@ By using Nino (Discord Bot) You understand the following:
 * The bot is not intended for educational use, it is meant to be used in a fun and general manner for the discord platform.
 * When your data is handled by Nino it is stored securely, See privacy policy for more details.
 * If your child is under the age of 16-18 it is in the parent’s responsibility to make sure that any feature of the bot is hidden or restricted.
-* Nino is not in any way affiliated with discord. We provide a service on the Discord platform. Any issues with the bot can be sorted through these areas of contact: Discord Support Server: [https://discord.gg/yDnbEDH](https://discord.gg/yDnbEDH)
+* Nino is not in any way affiliated with discord. We provide a service on the Discord platform. Any issues with the bot can be sorted through these areas of contact: Discord Support Server: [https://discord.gg/JjHGR6vhcG](https://discord.gg/JjHGR6vhcG)
 ## Website Terms Of Service
 These terms and conditions outline the rules and regulations for the use of Nino's Website.
 By accessing the website we assume you accept these terms and conditions in full. Do not continue to use Nino's website if you do not accept all of the terms and conditions stated on this page.
@@ -69,4 +69,4 @@ arising in contract, in tort (including negligence) and for breach of statutory 
 To the extent that the website and the information and services on the website are provided free of
 charge, we will not be liable for any loss or damage of any nature.
 
-Copyright © 2020 The Nino Team All Rights Reserved
+Copyright © 2019-2021 The Nino Team All Rights Reserved
