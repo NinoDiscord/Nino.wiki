@@ -1,1 +1,1 @@
-**Nino** (c) 2019-2020 | [August](https://augu.dev) and [dondish](https://github.com/dondish)
+**Nino** (c) 2019-2021 | [August](https://augu.dev), [Ice](https://github.com/IceeMC), [Maisy](https://likesdinosaurs.com)
